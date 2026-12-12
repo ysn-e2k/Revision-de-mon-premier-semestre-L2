@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Entraînement L2 SDN</title>
+<meta name="claude:search" content="Site d'entraînement à la programmation pour quatre matières de L2 : structures de données en C, architecture système (bash, grep, makefile, fork, exec, tubes), PHP et bases de données (formulaires, sessions, SQL, PDO) et objet en Java (classes, héritage, exceptions, collections, Swing). Chaque exercice a un énoncé, un éditeur façon VS Code avec suggestions, des tests à valider pour ouvrir le suivant, trois indices et une solution expliquée. Chaque matière a son cours. La progression s'exporte et s'importe avec un code. Recherche avec Ctrl + K, thème clair et sombre.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>/* thème et barre latérale choisis par le visiteur, appliqués avant le premier affichage */
+try { const u = JSON.parse(localStorage.getItem('l2sdn-ui') || '{}'); if (u.theme) document.documentElement.dataset.theme = u.theme; if (u.side) document.documentElement.dataset.side = u.side; } catch (e) {}</script>
+</head>
+<body>
+<div class="shell">
+  <aside class="side" id="side">
+    <div class="side-top">
+      <a class="logo" href="#accueil"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="currentColor"/><path d="M10 7.5 6.5 12l3.5 4.5M14 7.5l3.5 4.5-3.5 4.5" fill="none" stroke="var(--shell)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>L2 SDN</a>
+      <button class="ib" id="side-hide" aria-label="Masquer la barre latérale"></button>
+    </div>
+    <button class="find" id="find"><span id="find-i"></span>Rechercher<kbd>Ctrl K</kbd></button>
+    <nav class="nav" id="nav" aria-label="Matières"></nav>
+    <div class="side-foot" role="group" aria-label="Thème" id="theme"></div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="panel">
+    <header class="bar">
+      <button class="ib" id="side-show" aria-label="Afficher la barre latérale"></button>
+      <nav class="crumb" id="crumb" aria-label="Fil d'Ariane"></nav>
+      <div class="bar-act" id="act"></div>
+    </header>
+    <main id="app" tabindex="-1"><p class="loading">Chargement des exercices…</p></main>
+  </div>
+</div>
+<dialog class="modal" id="modal" aria-labelledby="mtitle">
+  <h2 id="mtitle"></h2>
+  <div id="mbody"></div>
+  <div class="row end" id="mbtns"></div>
+</dialog>
+<dialog class="pal" id="pal" aria-label="Rechercher">
+  <div class="pal-in"><span id="pal-i"></span><input id="pal-q" type="text" placeholder="Exercice ou chapitre" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="pal-l" aria-label="Rechercher un exercice ou un chapitre"><kbd>Échap</kbd></div>
+  <ul id="pal-l" role="listbox" aria-label="Résultats"></ul>
+</dialog>
+<script src="js/cinterp.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/sql.js"></script>
+<script src="js/phpinterp.js"></script>
+<script src="js/javaparse.js"></script>
+<script src="js/javalib.js"></script>
+<script src="js/javainterp.js"></script>
+<script src="js/judge.js"></script>
+<script src="js/data-sda.js"></script>
+<script src="js/data-sda2.js"></script>
+<script src="js/data-archi.js"></script>
+<script src="js/data-archi2.js"></script>
+<script src="js/data-php.js"></script>
+<script src="js/data-php2.js"></script>
+<script src="js/data-java.js"></script>
+<script src="js/data-java2.js"></script>
+<script src="js/cours-sda.js"></script>
+<script src="js/cours-archi.js"></script>
+<script src="js/cours-php.js"></script>
+<script src="js/cours-java.js"></script>
+<script src="js/suggestions.js"></script>
+<script src="js/langages.js"></script>
+<script src="js/editeur.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
